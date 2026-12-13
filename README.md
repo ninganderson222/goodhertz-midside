@@ -123,3 +123,4 @@ You can leave it on, but it defeats the purpose of stereo. Toggle it on for peri
 Goodhertz Midside is developed and sold by Goodhertz, Inc. Windows, VST3, AAX, and Pro Tools are trademarks of their respective owners. Feature availability and system requirements can change between plugin versions.
 
 <!-- m:ad17f42571 -->
+
